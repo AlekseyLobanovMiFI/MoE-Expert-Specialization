@@ -1,0 +1,7 @@
+# веса моделей и данные — большие, хранятся на Google Drive
+*.pt
+*.npy
+data/
+ckpt/
+__pycache__/
+.ipynb_checkpoints/
