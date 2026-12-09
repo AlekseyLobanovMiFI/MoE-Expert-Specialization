@@ -1,7 +1,0 @@
-torch>=2.3
-transformers>=4.40
-datasets>=2.19
-numpy
-pandas
-matplotlib
-gradio>=4.0
